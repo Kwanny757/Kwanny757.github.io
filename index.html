@@ -6,9 +6,9 @@
   <title>Dekwan K. Harris — IT Help Desk Portfolio</title>
   <style>
     :root {
-      --bg: #0b1120;
-      --card: #162033;
-      --border: #2a3954;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #38bdf8;
@@ -19,9 +19,6 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg);
-      background-image: linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
-      background-size: 32px 32px;
       color: var(--text);
       line-height: 1.6;
       padding: 40px 20px;
@@ -56,7 +53,6 @@
       border-radius: 12px;
       padding: 28px;
       margin-bottom: 24px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
     .project-card h2 {
       font-size: 1.3rem;
@@ -73,7 +69,7 @@
       height: 0;
       overflow: hidden;
       border-radius: 10px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
       margin-bottom: 24px;
     }
     .video-wrapper iframe {
@@ -88,7 +84,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .ticket-card {
       background-color: var(--bg);
@@ -121,38 +117,19 @@
       color: var(--muted);
       font-size: 0.85rem;
     }
-    .pdf-section {
-      margin-top: 8px;
+    .pdf-link-wrap {
       text-align: center;
-    }
-    .pdf-section h3 {
-      font-size: 1.05rem;
-      text-align: left;
-      margin-bottom: 12px;
-    }
-    .pdf-viewer {
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
-      background-color: #ffffff;
-    }
-    .pdf-viewer iframe {
-      width: 100%;
-      height: 700px;
-      border: 0;
-      display: block;
+      margin-top: 8px;
     }
     .btn {
       display: inline-block;
-      margin-top: 14px;
       background-color: var(--accent);
       color: var(--bg);
-      padding: 10px 20px;
+      padding: 12px 24px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.95rem;
     }
     .btn:hover {
       opacity: 0.9;
@@ -206,45 +183,4 @@
           <span class="badge badge-solved">Solved</span>
           <h3>Ticket #7 — VPN Disconnect</h3>
           <p>
-            Resolved a VPN disconnect by updating the client and reconnecting the user to their shared drive.
-          </p>
-        </div>
-
-        <div class="ticket-card">
-          <span class="badge badge-solved">Solved</span>
-          <h3>Ticket #9 — Offline Printer</h3>
-          <p>
-            Followed the knowledge base to restart the print service, clear the print queue, and print off a test page.
-          </p>
-        </div>
-
-        <div class="ticket-card">
-          <span class="badge badge-progress">In Progress</span>
-          <h3>Ticket #8 — Conference Room Wi-Fi</h3>
-          <p>
-            Escalated to Tier 2 Network Engineering with ping test results documented in the internal note for handoff.
-          </p>
-        </div>
-      </div>
-
-      <!-- Embedded Scrollable PDF Report -->
-      <div class="pdf-section">
-        <h3>Full Lab Report (PDF)</h3>
-        <div class="pdf-viewer">
-          <iframe
-            src="Tier_1_IT_Help_Desk_Lab_Report_Zendesk.pdf#navpanes=0"
-            title="Tier 1 IT Help Desk Lab Report (PDF)">
-          </iframe>
-        </div>
-        <a href="Tier_1_IT_Help_Desk_Lab_Report_Zendesk.pdf" target="_blank" rel="noopener noreferrer" class="btn">
-          Open PDF in New Tab
-        </a>
-      </div>
-    </main>
-
-    <footer>
-      &copy; 2026 Dekwan K. Harris &bull; Built with GitHub Pages
-    </footer>
-  </div>
-</body>
-</html>
+            Resolved a VPN disconnect
