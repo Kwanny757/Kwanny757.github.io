@@ -64,3 +64,187 @@
     }
     .project-card > p {
       color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      margin-bottom: 24px;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .ticket-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .badge-solved {
+      background-color: rgba(34, 197, 94, 0.15);
+      color: var(--solved);
+    }
+    .badge-progress {
+      background-color: rgba(245, 158, 11, 0.15);
+      color: var(--progress);
+    }
+    .ticket-card h3 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    .ticket-card p {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .pdf-section {
+      margin-top: 8px;
+      text-align: center;
+    }
+    .pdf-section h3 {
+      font-size: 1.05rem;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .pdf-viewer {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      background-color: #ffffff;
+    }
+    .pdf-viewer iframe {
+      width: 100%;
+      height: 700px;
+      border: 0;
+      display: block;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      background-color: var(--accent);
+      color: var(--bg);
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Dekwan K. Harris</h1>
+      <div class="subtitle">IT Help Desk &amp; Technical Support Portfolio</div>
+      <p>
+        Hands-on IT support labs demonstrating ticket triage, Active Directory administration, VPN and printer troubleshooting, and Tier 2 escalations.
+      </p>
+    </header>
+
+    <main class="project-card">
+      <h2>Project 1: Tier 1 IT Help Desk Queue Walkthrough (Zendesk Lab)</h2>
+      <p>
+        A 54-second end-to-end walkthrough of four support tickets managed in a simulated Zendesk Tier 1 queue—covering triage, internal documentation, knowledge base usage, and escalation handoffs.
+      </p>
+
+      <!-- YouTube Walkthrough Video -->
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/zBFUwGCDY4g?si=rprBN1O9xsHmRHaD"
+          title="Tier 1 IT Help Desk Queue Walkthrough — Zendesk Lab"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Ticket Summary Cards -->
+      <div class="ticket-grid">
+        <div class="ticket-card">
+          <span class="badge badge-solved">Solved</span>
+          <h3>Ticket #5 — Password Reset</h3>
+          <p>
+            Claimed ticket, set Priority to High, tagged password-reset, unlocked the account in Active Directory, documented steps in an internal note, and sent a clear public reply.
+          </p>
+        </div>
+
+        <div class="ticket-card">
+          <span class="badge badge-solved">Solved</span>
+          <h3>Ticket #7 — VPN Disconnect</h3>
+          <p>
+            Resolved a VPN disconnect by updating the client and reconnecting the user to their shared drive.
+          </p>
+        </div>
+
+        <div class="ticket-card">
+          <span class="badge badge-solved">Solved</span>
+          <h3>Ticket #9 — Offline Printer</h3>
+          <p>
+            Followed the knowledge base to restart the print service, clear the print queue, and print off a test page.
+          </p>
+        </div>
+
+        <div class="ticket-card">
+          <span class="badge badge-progress">In Progress</span>
+          <h3>Ticket #8 — Conference Room Wi-Fi</h3>
+          <p>
+            Escalated to Tier 2 Network Engineering with ping test results documented in the internal note for handoff.
+          </p>
+        </div>
+      </div>
+
+      <!-- Embedded Scrollable PDF Report -->
+      <div class="pdf-section">
+        <h3>Full Lab Report (PDF)</h3>
+        <div class="pdf-viewer">
+          <iframe
+            src="Tier_1_IT_Help_Desk_Lab_Report_Zendesk.pdf#navpanes=0"
+            title="Tier 1 IT Help Desk Lab Report (PDF)">
+          </iframe>
+        </div>
+        <a href="Tier_1_IT_Help_Desk_Lab_Report_Zendesk.pdf" target="_blank" rel="noopener noreferrer" class="btn">
+          Open PDF in New Tab
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 Dekwan K. Harris &bull; Built with GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
