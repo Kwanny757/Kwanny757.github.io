@@ -39,7 +39,7 @@
     <header>
       <h1>Dekwan K. Harris</h1>
       <div class="subtitle">IT Help Desk &amp; Technical Support Portfolio</div>
-      <p>Hands-on IT support labs demonstrating ticket triage, Active Directory administration, VPN and printer troubleshooting, and Tier 2 escalations.</p>
+      <p>Hands-on IT support labs demonstrating ticket triage, Active Directory administration, network diagnostics, VPN and printer troubleshooting, and Tier 2 escalations.</p>
     </header>
     <main class="projects-grid">
       <section class="project-card">
@@ -70,8 +70,22 @@
         </div>
         <div class="pdf-link-wrap"><a href="Active%20Directory%20Home%20Lab%20-%20Project%202.pdf" target="_blank" rel="noopener noreferrer" class="btn">View Full Lab Report (PDF)</a></div>
       </section>
+      <section class="project-card">
+        <h2>Project 3: Network Troubleshooting &amp; DNS Flush (Zendesk + Windows)</h2>
+        <p>A 46-second Tier 1 troubleshooting walkthrough simulating Ticket #11 for user Marcus Reed (no internet connectivity and slow PC)—covering Command Prompt diagnostics, Event Viewer, Task Manager, and full Zendesk ticket closure.</p>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/xaItx1Mm2oM" title="IT Help Desk Lab: Network Troubleshooting & DNS Flush" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="ticket-grid">
+          <div class="ticket-card"><span class="badge badge-solved">Completed</span><h3>Command Prompt Diagnostics</h3><p>Ran <code>ipconfig /all</code>, <code>ping 8.8.8.8</code> (0% packet loss), <code>nslookup google.com</code>, and flushed the DNS resolver cache with <code>ipconfig /flushdns</code>.</p></div>
+          <div class="ticket-card"><span class="badge badge-solved">Completed</span><h3>Event Viewer Log Review</h3><p>Reviewed Windows System event logs for critical errors or hardware faults and confirmed normal service operation.</p></div>
+          <div class="ticket-card"><span class="badge badge-solved">Completed</span><h3>Task Manager Performance</h3><p>Checked the Performance tab to confirm normal resource utilization (3% CPU, 25% Memory) with no hardware bottlenecks.</p></div>
+          <div class="ticket-card"><span class="badge badge-solved">Solved</span><h3>Ticket #11 — Closure</h3><p>Documented findings in a public closing reply, applied tags (<code>network</code>, <code>dns</code>, <code>performance</code>), and marked Ticket #11 as Solved in Zendesk.</p></div>
+        </div>
+        <div class="pdf-link-wrap"><a href="it_help_desk_lab_report_ticket_11.pdf" target="_blank" rel="noopener noreferrer" class="btn">View Full Lab Report (PDF)</a></div>
+      </section>
     </main>
-    <footer>&copy; 2026 Dekwan K. Harris &bull; Built with GitHub Pages</footer>
+    <footer>&copy; 2027 Dekwan K. Harris &bull; Built with GitHub Pages</footer>
   </div>
 </body>
 </html>
